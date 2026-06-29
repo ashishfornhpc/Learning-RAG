@@ -1,0 +1,6 @@
+
+Python is a versatile and powerful programming language that is widely used for various applications, including web development, data analysis, artificial intelligence, and more. Here are the essential steps to get started with Python:
+
+Installing Python
+
+Python can be installed on various operating systems, including Windows, macOS, and Linux. You can download the latest version of Python from the official Python website. For Windows users, you can also install Python from the Microsoft Store.
